@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منصة الدراسات الإسلامية | التميز في القرآن</title>
+    <style>
+        :root {
+            --primary-color: #81D8D0; /* تيفاني هادئ */
+            --secondary-color: #D4AF37; /* ذهبي مطفي */
+            --bg-color: #F9FBF9; /* كريمي فاتح جداً */
+            --text-dark: #2C3E50;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-dark);
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary-color), #5fb9b0);
+            color: white;
+            padding: 2rem;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 20px auto;
+            padding: 20px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 15px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+            border-right: 5px solid var(--secondary-color);
+        }
+
+        .student-of-month {
+            text-align: center;
+            background: linear-gradient(to bottom, #ffffff, #fffef0);
+            border: 2px solid var(--secondary-color);
+        }
+
+        .gold-text { color: var(--secondary-color); font-weight: bold; }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        th { background-color: var(--primary-color); color: white; padding: 12px; }
+        td { border: 1px solid #eee; padding: 10px; text-align: center; }
+
+        .badge {
+            background: var(--secondary-color);
+            color: white;
+            padding: 5px 10px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+        }
+
+        .stats-container {
+            display: flex;
+            justify-content: space-around;
+            gap: 15px;
+        }
+
+        .stat-box {
+            background: var(--primary-color);
+            color: white;
+            padding: 15px;
+            border-radius: 10px;
+            flex: 1;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>نور الوحيين للدراسات الإسلامية</h1>
+    <p>منصة الطالبة المتميزة في حفظ القرآن وتلاوته</p>
+</header>
+
+<div class="container">
+    
+    <div class="card student-of-month">
+        <h2 class="gold-text">🏆 نجمة الشهر 🏆</h2>
+        <div style="font-size: 1.5rem; margin: 10px 0;">الطالبة: نورة العتيبي</div>
+        <p>بسبب تميزها في "حسن الترتيل" والانضباط</p>
+    </div>
+
+    <div class="stats-container">
+        <div class="stat-box"><h3>85%</h3><p>نسبة إنجاز الفصل</p></div>
+        <div class="stat-box"><h3>12</h3><p>خاتمات الجزء</p></div>
+    </div>
+
+    <div class="card">
+        <h3>📊 سجل المتابعة الأسبوعي</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>اسم الطالبة</th>
+                    <th>السورة</th>
+                    <th>نوع التقييم</th>
+                    <th>الحالة</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>سارة أحمد</td>
+                    <td>النبأ</td>
+                    <td>تسميع</td>
+                    <td><span class="badge">ممتاز ⭐</span></td>
+                </tr>
+                <tr>
+                    <td>هند محمد</td>
+                    <td>النازعات</td>
+                    <td>تلاوة</td>
+                    <td><span class="badge">جيد جداً</span></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+</div>
+
+</body>
+</html>
